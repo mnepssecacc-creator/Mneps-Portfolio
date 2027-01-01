@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic &amp; Simple Portfolio</title>
+
+  <!-- Google Fonts: Montserrat & Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="atas" class="lightbox-open">
+
+  <!-- ================= 00. OPENING / INTRO SCREEN ================= -->
+  <div
+    class="intro-overlay active"
+    id="introOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Pembuka portofolio"
+    title="Double-click untuk melewati intro"
+  >
+    <p class="intro-skip-hint" aria-hidden="true">Double-click untuk lewati</p>
+
+    <div class="intro-content">
+      <div class="intro-text-group" id="introTextGroup">
+        <p class="intro-eyebrow">This web was designed by</p>
+        <p class="intro-handle">@mneps.gtxuma</p>
+      </div>
+    </div>
+
+    <div class="intro-chibi-wrap">
+      <img
+        src="Chibi Eishin/Precise Chocolatier/Desain tanpa judul (7).svg"
+        alt="Chibi pembuka"
+        class="intro-chibi-img"
+        id="introChibi"
+        draggable="false"
+      >
+    </div>
+  </div>
+
+  <!-- ================= 01. NAVBAR & 3 LOGO FLIP ================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+
+      <!-- 3 Logo Pojok Kiri (1x klik: putar & ganti | Double-click: preview besar + blur) -->
+      <div class="nav-logos" aria-label="Logo navigasi">
+        <button type="button" class="nav-logo-btn" title="1x klik: putar &amp; ganti • Double-click: perbesar" aria-label="Logo 1">
+          <img src="Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-5.png" alt="Logo 1" class="nav-logo-img" draggable="false">
+        </button>
+        <button type="button" class="nav-logo-btn" title="1x klik: putar &amp; ganti • Double-click: perbesar" aria-label="Logo 2">
+          <img src="Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-6.png" alt="Logo 2" class="nav-logo-img" draggable="false">
+        </button>
+        <button type="button" class="nav-logo-btn" title="1x klik: putar &amp; ganti • Double-click: perbesar" aria-label="Logo 3">
+          <img src="Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-7.png" alt="Logo 3" class="nav-logo-img" draggable="false">
+        </button>
+      </div>
+
+      <!-- Menu Navigasi Kanan -->
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+
+          <!-- Dropdown Social Media (muncul pas hover / fokus) -->
+          <li class="nav-dropdown">
+            <a href="#credits" class="dropdown-trigger" aria-haspopup="true">Social Media</a>
+            <ul class="dropdown-menu">
+              <li>
+                <a href="https://pin.it/1Ewh5yP1I" target="_blank" rel="noopener noreferrer">
+                  <span>Pinterest</span>
+                  <span class="social-icon" aria-hidden="true">
+                    <img loading="lazy" src="Img src/Logo Brand/pinterest-seeklogo (1).svg" alt="">
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li><a href="#design-project">Design Project</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ================= KONTEN UTAMA (BG BIRU) ================= -->
+  <main class="main-blue">
+
+    <!-- ================= 02. HERO SECTION (CUSTOM PNG PORTFOLIO) ================= -->
+    <section class="hero container" id="home">
+      <div class="hero-title-group">
+        <!-- SLOT GAMBAR PNG HERO DARI ADOBE EXPRESS -->
+        <h1 class="hero-title hero-title-slot">
+          <img src="Untitled - 01 Januari 2027 pukul 08.25.08-1.png" alt="Basic and Simple PORTFOLIO" class="hero-title-img">
+        </h1>
+      </div>
+    </section>
+
+    <!-- ================= 03. INTRODUCTION ================= -->
+    <section class="intro container" id="about">
+      <h2 class="section-heading">Introduction</h2>
+      <p class="intro-text">
+        Perkenalkan, saya <strong>Munif / Mneps</strong>, seseorang yang suka bereksplorasi dan selalu penasaran dengan hal-hal baru. Berawal dari rasa ingin tahu tersebut, saya mulai mendalami Graphic Design, UI/UX, serta Frontend development, dan memanfaatkan beberapa tools Artificial Intelligence (AI) secukupnya sesuai kebutuhan.
+        <strong>Saat ini saya masih terus belajar dan berharap ke depannya bisa mendapat pengalaman berkolaborasi dalam tim.</strong>
+      </p>
+    </section>
+
+    <!-- ================= 04. SKILLS (5 KOLOM) ================= -->
+    <section class="skills container">
+      <div class="pill-wrap">
+        <h2 class="pill-yellow">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <p>Memiliki kemampuan problem solving dan mencari alternatif solusi saat mengerjakan proyek.</p>
+        </div>
+        <div class="skill-item">
+          <p>Memiliki kreativitas dalam desain dan storytelling, serta memahami dasar-dasar desain dan tujuannya.</p>
+        </div>
+        <div class="skill-item">
+          <p>Dapat membantu mengarahkan kerja kelompok dengan baik untuk mencapai tujuan bersama.</p>
+        </div>
+        <div class="skill-item">
+          <p>Memahami dan menerapkan dasar HTML dan CSS di<br>VS Code.</p>
+        </div>
+        <div class="skill-item">
+          <p>Dapat mengatur prioritas dan manajemen waktu dalam proses pembuatan proyek.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05. TOOLS & DEVICE (4 KOLOM) ================= -->
+    <section class="tools container">
+      <div class="pill-wrap">
+        <h2 class="pill-yellow">Tools &amp; Device</h2>
+      </div>
+      <div class="tools-grid">
+        <ul class="tools-list">
+          <li>Adobe Express</li>
+          <li>Figma</li>
+          <li>VS Code</li>
+        </ul>
+        <ul class="tools-list">
+          <li>Canva</li>
+          <li>CapCut</li>
+          <li>Snapseed</li>
+        </ul>
+        <ul class="tools-list">
+          <li>Google Gemini AI</li>
+          <li>OpenAI ChatGPT</li>
+          <li>DeepSeek AI</li>
+        </ul>
+        <ul class="tools-list">
+          <li>Itel P65</li>
+          <li>Samsung Chromebook 4</li>
+          <li>Lenovo Thinkplus TH11</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 06. PERJALANAN BELAJAR / ALUR KARIER ================= -->
+    <section class="career container">
+      <h2 class="section-heading">Perjalanan Belajar</h2>
+
+      <article class="career-item">
+        <h3 class="career-subtitle">Berkenalan dengan logika pemrograman</h3>
+        <p class="career-text">
+          Perjalanan saya dimulai saat pertama kali mengenal logika coding lewat Scratch dan mencoba membuat beberapa game sederhana yang unik. Seiring waktu, proyek yang dibuat berkembang menjadi lebih kompleks. Saat ini saya juga mempelajari dasar HTML dan CSS melalui freeCodeCamp, dengan rencana melanjutkan ke JavaScript untuk memperdalam pengembangan Frontend.
+        </p>
+      </article>
+
+      <article class="career-item">
+        <h3 class="career-subtitle">Membuat proyek game mandiri</h3>
+        <p class="career-text">
+          Berawal dari ketertarikan pada pengembangan game, saya mulai mengerjakan proyek-proyek Scratch secara mandiri tanpa menjiplak sepenuhnya dari tutorial, mengandalkan logika dan eksperimen sendiri di perangkat yang ada. Meskipun sering menemui kendala di tengah proses, saya terus belajar dan memperbaiki setiap proyek yang dikerjakan.
+        </p>
+      </article>
+
+      <!-- Tombol Link ke Project Game Scratch -->
+      <div class="career-link-wrap">
+        <a
+          href="https://scratch.mit.edu/projects/1324485157/"
+          class="career-link-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Coba Game Scratch yang Pernah Saya Buat</span>
+          <span class="link-circle" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <article class="career-item career-expanded">
+        <h3 class="career-subtitle">Eksperimen JavaScript &amp; ekstensi browser</h3>
+        <p class="career-text">
+          Dari rasa penasaran terhadap cara kerja otomasi di browser, saya mulai bereksperimen membuat ekstensi Chrome sederhana berbasis JavaScript dengan bantuan tools AI sebagai teman belajar. Proyek tersebut melewati banyak sekali tahap revisi dan uji coba sampai saya makin paham alur kode dan antarmuka interaktif. Saat ini kode proyek tersebut masih disimpan untuk penggunaan pribadi dan belum bersifat open source.
+        </p>
+      </article>
+    </section>
+
+    <!-- ================= 07. ALL DESIGN PROJECT (GALERI + QUOTE) ================= -->
+    <section class="projects container" id="design-project">
+      <div class="projects-header-wrap">
+        <div class="projects-pill">
+          <span class="projects-pill-text">All Design Project</span>
+          <span class="bookmark-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <!-- COLLAGE GALLERY (17 Gambar + 4 Kartu Quote Interaktif) -->
+      <div class="collage-canvas">
+
+        <div class="img-box card-01 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/39/bb/94/39bb944bc2b0992a00ee7a7919bc74ca.jpg" alt="Desain Oguri Cap">
+        </div>
+
+        <div class="img-box card-02 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/b9/74/bf/b974bf71b7e301b5c7aa354dbec4a99d.jpg" alt="Desain Dream Journey">
+        </div>
+
+        <div class="img-box card-03 m-portrait">
+          <img loading="lazy" src="Img src/Karya/Nais Natur.png" alt="Poster Jangan Bullying Lagi">
+        </div>
+
+        <div class="img-box card-04 m-portrait">
+          <img loading="lazy" src="https://i.pinimg.com/736x/d2/2d/8d/d22d8d7098f7ada82169d27470804750.jpg" alt="Poster Future Princess">
+        </div>
+
+        <div class="img-box card-08 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/a3/c8/09/a3c809824ecd97f222223bf17718fb1b.jpg" alt="Desain Agnes Tachyon">
+        </div>
+
+        <div class="img-box card-09 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/0a/a1/0d/0aa10da4d5605727efd960867eb41410.jpg" alt="Desain Admire Vega">
+        </div>
+
+        <div class="img-box card-05 m-wide">
+          <img loading="lazy" src="Img src/Karya/King Hlo.png" alt="Banner King Halo">
+        </div>
+
+        <!-- 06 · Quote Box Kuning -->
+        <div class="img-box card-06 m-square quote-card quote-yellow">
+          <div class="quote-inner">
+            <div class="quote-face quote-back">
+              <span class="quote-back-icon" aria-hidden="true">&#10077;</span>
+              <span class="quote-back-label">Klik</span>
+            </div>
+            <div class="quote-face quote-front">
+              <p>
+                Creative<br>
+                Criticism<br>
+                Times<br>
+                Deadlines<br>
+                Working On It<br>
+                And Process
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12 · Quote Box Gelap -->
+        <div class="img-box card-12 m-square quote-card quote-dark">
+          <div class="quote-inner">
+            <div class="quote-face quote-back">
+              <span class="quote-back-icon" aria-hidden="true">&#10077;</span>
+              <span class="quote-back-label">Klik</span>
+            </div>
+            <div class="quote-face quote-front">
+              <p>
+                &ldquo;<strong>Desain</strong> Tidak <em>Lahir</em> Secara <strong>Langsung</strong>,
+                Namun Harus <strong>Mengorbankan</strong> <em>Banyak</em> Hal Untuk Melahirkannya.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="img-box card-07 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/17/48/ac/1748ac855ff89ebcbca269361f978da8.jpg" alt="Card Satono Diamond dan Kitasan Black">
+        </div>
+
+        <div class="img-box card-10 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/ba/82/cc/ba82cc587b7e1e9df6f7fc92ea576a64.jpg" alt="Gambar Story PIN">
+        </div>
+
+        <div class="img-box card-11 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/86/f0/33/86f033c247ae88f213a7d52ff94257ff.jpg" alt="Desain Haru Urara">
+        </div>
+
+        <div class="img-box card-13 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/cc/5c/61/cc5c619c612452633ad3829616d43b65.jpg" alt="Desain Narita Taishin">
+        </div>
+
+        <!-- 21 · Quote Box Hijau -->
+        <div class="img-box card-21 m-strip quote-card quote-green">
+          <div class="quote-inner">
+            <div class="quote-face quote-back">
+              <span class="quote-back-icon" aria-hidden="true">&#10077;</span>
+              <span class="quote-back-label">Klik</span>
+            </div>
+            <div class="quote-face quote-front">
+              <p>
+                &ldquo;<em>Gunakan</em> <strong>AI sebagai alat bantumu</strong>, jangan takut
+                untuk <em>beradaptasi</em> dan mempermudah <strong><em>hidupmu</em></strong>.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="img-box card-14 m-portrait">
+          <img loading="lazy" src="Img src/Karya/Tea Bottle.png" alt="Poster Teh Botol">
+        </div>
+
+        <div class="img-box card-15 m-portrait">
+          <img loading="lazy" src="https://i.pinimg.com/736x/45/da/e1/45dae13572a60bafd4f1862429bc5f43.jpg" alt="Poster Curren Chan">
+        </div>
+
+        <div class="img-box card-16 m-portrait">
+          <img loading="lazy" src="Img src/Karya/garem.png" alt="Poster Petualangan">
+        </div>
+
+        <div class="img-box card-18 m-portrait">
+          <img loading="lazy" src="Img src/Karya/HGN.png" alt="Poster Hari Guru Nasional">
+        </div>
+
+        <!-- 17 · Quote Box Ungu -->
+        <div class="img-box card-17 m-strip quote-card quote-purple">
+          <div class="quote-inner">
+            <div class="quote-face quote-back">
+              <span class="quote-back-icon" aria-hidden="true">&#10077;</span>
+              <span class="quote-back-label">Klik</span>
+            </div>
+            <div class="quote-face quote-front">
+              <p>
+                &ldquo;Jika <strong>Manusia</strong> Berbuat <em>Salah</em>, itu wajar.
+                Kan baru <strong><em>first-time</em></strong> buat hidup.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="img-box card-19 m-wide">
+          <img loading="lazy" src="https://i.pinimg.com/736x/6f/b8/b1/6fb8b1f7b4ebd6ce6b091b8b01f67771.jpg" alt="Banner Selamat Suzuka">
+        </div>
+
+        <div class="img-box card-20 m-tall">
+          <img loading="lazy" src="Img src/Karya/ado.png" alt="Poster Vertikal Ado">
+        </div>
+
+      </div>
+
+      <p class="projects-note">
+        Buat yang nyari desain selain tema anime, saat ini memang hampir nggak ada ya, karena aku belum banyak bikin desain promosi atau hari besar nasional untuk di-upload ke sosmed.
+        Oh iya, ada beberapa kutipan yang sengaja kuselipkan di sela-sela karya :)
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ================= 08. FREECODECAMP PROGRESS (GRADIENT GELAP -> #F1F4F8) ================= -->
+  <section class="fcc-progress" id="progress">
+    <div class="container">
+      <div class="fcc-header">
+        <img loading="lazy" src="Img src/Logo Brand/FCC White.svg" alt="freeCodeCamp" class="fcc-logo-img">
+        <h2 class="fcc-title">Progress</h2>
+      </div>
+
+      <div class="fcc-grid">
+        <!-- HTML -->
+        <div class="fcc-item">
+          <div class="fcc-info">
+            <h3 class="fcc-lang-name">HTML</h3>
+            <p class="fcc-lang-full">HyperText Markup Language</p>
+            <p class="fcc-steps">318 of 318</p>
+          </div>
+          <div class="fcc-side">
+            <img loading="lazy" src="Img src/Logo Brand/Html-1.svg" alt="HTML5" class="fcc-lang-icon">
+            <span class="fcc-status" aria-label="Selesai">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- CSS -->
+        <div class="fcc-item">
+          <div class="fcc-info">
+            <h3 class="fcc-lang-name">CSS</h3>
+            <p class="fcc-lang-full">Cascading Style Sheets</p>
+            <p class="fcc-steps">1234 of 1234</p>
+          </div>
+          <div class="fcc-side">
+            <img loading="lazy" src="Img src/Logo Brand/CSS3_logo.svg" alt="CSS3" class="fcc-lang-icon">
+            <span class="fcc-status" aria-label="Selesai">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- JS -->
+        <div class="fcc-item">
+          <div class="fcc-info">
+            <h3 class="fcc-lang-name">JS</h3>
+            <p class="fcc-lang-full">JavaScript</p>
+            <p class="fcc-steps">0 of 1420</p>
+          </div>
+          <div class="fcc-side">
+            <img loading="lazy" src="Img src/Logo Brand/Unofficial_JavaScript_logo_2.svg" alt="JavaScript" class="fcc-lang-icon">
+            <span class="fcc-status" aria-label="Belum dimulai">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 09. SPECIAL CREDITS & MARQUEE (BG #F1F4F8) ================= -->
+  <section class="credits-section" id="credits">
+    <div class="container">
+      <h2 class="credits-title">Special Credits</h2>
+    </div>
+
+    <!-- Marquee penuh 1 baris (isi 2x supaya loop mulus tanpa putus) -->
+    <div class="credits-marquee">
+      <div class="credits-track">
+
+        <!-- Set Utama (selalu mulai dari Pinterest) -->
+        <ul class="credits-list">
+          <li><img src="Img src/Logo Brand/pinterest-seeklogo.svg" alt="Pinterest" class="logo-pinterest"></li>
+          <li><img src="Img src/Logo Brand/cygames.svg" alt="Cygames" class="logo-cygames"></li>
+          <li><img src="Img src/Logo Brand/google-2015-seeklogo.png" alt="Google" class="logo-google"></li>
+          <li><img src="Img src/Logo Brand/figma-seeklogo.svg" alt="Figma" class="logo-figma"></li>
+          <li><img src="Img src/Logo Brand/gemini-seeklogo.svg" alt="Gemini" class="logo-gemini"></li>
+          <li><img src="Img src/Logo Brand/openai-seeklogo.svg" alt="OpenAI" class="logo-openai"></li>
+          <li><img src="Img src/Logo Brand/adobe-seeklogo.svg" alt="Adobe" class="logo-adobe"></li>
+          <li><img src="Img src/Logo Brand/Canva_Logo_0.svg" alt="Canva" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/dpos.svg" alt="davos-candy" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/google-fonts-seeklogo.svg" alt="Google Fonts" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/FreeCodeCamp_logo.svg" alt="freeCodeCamp" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/GitHub_Lockup_Black_Clearspace.svg" alt="GitHub" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/Brandfetch_Brandfetch_Logo_1.svg" alt="Brandfetch" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/WIkimed.svg" alt="Wikimedia" class="logo-extra"></li>
+        </ul>
+
+        <!-- Duplikat buat loop mulus (src harus sama persis dengan Set Utama!) -->
+        <ul class="credits-list" aria-hidden="true">
+          <li><img src="Img src/Logo Brand/pinterest-seeklogo.svg" alt="Pinterest" class="logo-pinterest"></li>
+          <li><img src="Img src/Logo Brand/cygames.svg" alt="Cygames" class="logo-cygames"></li>
+          <li><img src="Img src/Logo Brand/google-2015-seeklogo.png" alt="Google" class="logo-google"></li>
+          <li><img src="Img src/Logo Brand/figma-seeklogo.svg" alt="Figma" class="logo-figma"></li>
+          <li><img src="Img src/Logo Brand/gemini-seeklogo.svg" alt="Gemini" class="logo-gemini"></li>
+          <li><img src="Img src/Logo Brand/openai-seeklogo.svg" alt="OpenAI" class="logo-openai"></li>
+          <li><img src="Img src/Logo Brand/adobe-seeklogo.svg" alt="Adobe" class="logo-adobe"></li>
+          <li><img src="Img src/Logo Brand/Canva_Logo_0.svg" alt="Canva" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/dpos.svg" alt="davos-candy" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/google-fonts-seeklogo.svg" alt="Google Fonts" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/FreeCodeCamp_logo.svg" alt="freeCodeCamp" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/GitHub_Lockup_Black_Clearspace.svg" alt="GitHub" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/Brandfetch_Brandfetch_Logo_1.svg" alt="Brandfetch" class="logo-extra"></li>
+          <li><img src="Img src/Logo Brand/WIkimed.svg" alt="Wikimedia" class="logo-extra"></li>
+        </ul>
+
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="disclaimer">
+        <p>Karya desain di halaman ini merupakan milik @mneps.gtxuma, dengan sebagian aset dan karakter merujuk pada pemilik/artist aslinya. Mohon tidak mengambil atau mengklaim ulang tanpa izin.</p>
+        <p>Web designed by Munif and ChatGPT at Figma</p>
+        <p>Web programmed by Gemini and Munif at VS Code</p>
+
+        <!-- 3 kolom sejajar kayak arah freeCodeCamp Progress -->
+        <div class="license-grid">
+          <div class="license-item">
+            <h3 class="license-heading">HTML5 Badge</h3>
+            <ul>
+              <li>Creator: World Wide Web Consortium (W3C)</li>
+              <li>Source: <a href="https://www.w3.org/html/logo/index.html" target="_blank" rel="noopener noreferrer">https://www.w3.org/html/logo/index.html</a></li>
+              <li>License: CC BY 3.0</li>
+              <li>Changes: None</li>
+            </ul>
+          </div>
+
+          <div class="license-item">
+            <h3 class="license-heading">CSS3 Logo</h3>
+            <ul>
+              <li>Creator: daPhyre, Elfi, and ExE Boss</li>
+              <li>Source: <a href="https://commons.wikimedia.org/wiki/File:CSS3_logo.svg" target="_blank" rel="noopener noreferrer">https://commons.wikimedia.org/wiki/File:CSS3_logo.svg</a></li>
+              <li>License: CC BY 3.0</li>
+              <li>Changes: None</li>
+            </ul>
+          </div>
+
+          <div class="license-item">
+            <h3 class="license-heading">JavaScript Logo</h3>
+            <ul>
+              <li>Creator: Chris Williams</li>
+              <li>Source: <a href="https://commons.wikimedia.org/wiki/File:Unofficial_JavaScript_logo_2.svg" target="_blank" rel="noopener noreferrer">https://commons.wikimedia.org/wiki/File:Unofficial_JavaScript_logo_2.svg</a></li>
+              <li>License: Public Domain (per Wikimedia Commons file page)</li>
+              <li>Original source: GitHub</li>
+              <li>Changes: None</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="copyright">December 2026. All Rights Reserved.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10. FOOTER (BG #F1F4F8) ================= -->
+  <footer class="footer-light">
+    <div class="container footer-inner">
+      <div class="quote-block">
+        <h2 class="quote-heading">Quote untuk yang sudah sampai bawah</h2>
+        <blockquote class="quote-text">
+          &ldquo;Ciptaan manusia tidak akan <strong>sempurna</strong>, karena kita terus
+          mengejar <strong><em>kesempurnaan</em></strong>, padahal kita sendiri sudah menjadi
+          makhluk yang sempurna karena <strong>diciptakan olehnya</strong>.&rdquo;
+        </blockquote>
+      </div>
+
+      <div class="back-to-top-block">
+        <p class="back-to-top-label">Udah Sampe Bawah? Balik Lagi Keatas yuk!</p>
+        <a href="#atas" class="btn-meluncur">
+          <span aria-hidden="true">↑</span>
+          <span>MELUNCUR!</span>
+          <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= 11. CHIBI INTERAKTIF STICKY (KHUSUS DESKTOP) =================
+       Total 8 slot img src: 4 kostum x 2 pose (normal & hover).
+       Hover = ganti pose  |  Double-click = ganti kostum
+  -->
+  <div
+    class="chibi-widget chibi-awaiting-intro"
+    id="chibiWidget"
+    role="button"
+    tabindex="0"
+    title="Hover: ganti pose • Double-click: ganti kostum"
+    aria-label="Maskot chibi interaktif. Double-click untuk ganti kostum."
+  >
+    <span class="chibi-badge" id="chibiBadge" aria-hidden="true">Kostum 1/4</span>
+
+    <div class="chibi-stage">
+      <!-- KOSTUM 1 (Default) -->
+      <img src="Chibi Eishin/Precise Chocolatier/Desain tanpa judul (7).svg" alt="Chibi Kostum 1" class="chibi-img is-active" data-costume="0" data-pose="idle" draggable="false">
+      <img src="Chibi Eishin/Precise Chocolatier/Desain tanpa judul (6).svg" alt="" class="chibi-img" data-costume="0" data-pose="hover" draggable="false" aria-hidden="true">
+
+      <!-- KOSTUM 2 -->
+      <img src="Chibi Eishin/Starting Future/Desain tanpa judul (5).svg" alt="Chibi Kostum 2" class="chibi-img" data-costume="1" data-pose="idle" draggable="false">
+      <img src="Chibi Eishin/Starting Future/Desain tanpa judul (4).svg" alt="" class="chibi-img" data-costume="1" data-pose="hover" draggable="false" aria-hidden="true">
+
+      <!-- KOSTUM 3 -->
+      <img src="Chibi Eishin/Meisterschaft/Desain tanpa judul (3).svg" alt="Chibi Kostum 3" class="chibi-img" data-costume="2" data-pose="idle" draggable="false">
+      <img src="Chibi Eishin/Meisterschaft/Desain tanpa judul (2).svg" alt="" class="chibi-img" data-costume="2" data-pose="hover" draggable="false" aria-hidden="true">
+
+      <!-- KOSTUM 4 -->
+      <img src="Chibi Eishin/Reines Plätschern/Desain tanpa judul (1).svg" alt="Chibi Kostum 4" class="chibi-img" data-costume="3" data-pose="idle" draggable="false">
+      <img src="Chibi Eishin/Reines Plätschern/Desain tanpa judul.svg" alt="" class="chibi-img" data-costume="3" data-pose="hover" draggable="false" aria-hidden="true">
+    </div>
+
+    <!-- Pedestal putih opsional sesuai mockup (hapus baris ini kalau udah nyatu di PNG) -->
+    <div class="chibi-pedestal" aria-hidden="true"></div>
+  </div>
+
+  <!-- ================= 12. OVERLAY PREVIEW LOGO, KARYA & QUOTE ================= -->
+  <!-- Overlay Preview Logo Navbar (Double-click buka & tutup) -->
+  <div class="logo-overlay" id="logoOverlay" role="dialog" aria-modal="true" aria-label="Pratinjau logo" hidden>
+    <div class="logo-modal-card" id="logoModalCard" tabindex="-1" title="Double-click untuk menutup">
+      <img src="" alt="" class="logo-modal-img" id="logoModalImg" draggable="false">
+    </div>
+    <p class="modal-hint">Double-click logo (atau klik area luar) untuk menutup</p>
+  </div>
+
+  <!-- Overlay Lightbox Preview Karya (Tombol × + tilt 3D + double-click zoom + ←/→) -->
+  <div class="img-lightbox" id="imgLightbox" role="dialog" aria-modal="true" aria-label="Pratinjau karya" hidden>
+    <button type="button" class="img-lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+
+    <button type="button" class="img-lightbox-nav img-lightbox-prev" id="lightboxPrev" aria-label="Karya sebelumnya">&#10094;</button>
+    <button type="button" class="img-lightbox-nav img-lightbox-next" id="lightboxNext" aria-label="Karya berikutnya">&#10095;</button>
+
+    <div class="img-lightbox-stage" id="lightboxStage">
+      <img src="" alt="" class="img-lightbox-content" id="lightboxImg" draggable="false">
+    </div>
+
+    <div class="img-lightbox-meta">
+      <span class="img-lightbox-caption" id="lightboxCaption"></span>
+      <span class="img-lightbox-counter" id="lightboxCounter"></span>
+      <p class="modal-hint">Double-click gambar untuk zoom • Geser panah &larr;/&rarr; • Klik &times; untuk tutup</p>
+    </div>
+  </div>
+
+  <!-- Overlay Flip & Zoom Kartu Quote -->
+  <div class="quote-overlay" id="quoteOverlay" role="dialog" aria-modal="true" aria-label="Kutipan" hidden>
+    <div class="quote-modal-card" id="quoteModalCard" tabindex="-1" title="Double-click untuk kembali">
+      <div class="quote-modal-face quote-modal-back" id="quoteModalBack"></div>
+      <div class="quote-modal-face quote-modal-front" id="quoteModalFront"></div>
+    </div>
+    <p class="modal-hint">Double-click kartu (atau klik area luar) untuk balik &amp; tampilkan teks</p>
+  </div>
+
+  <!-- ================= SCRIPT INTERAKTIF ================= -->
+  <script>
+    // Helper: kunci/lepas scroll halaman berdasarkan apakah masih ada overlay aktif
+    function syncBodyScrollLock() {
+      const hasOpenOverlay = Boolean(
+        document.querySelector('.intro-overlay.active, .img-lightbox.active, .logo-overlay.active, .quote-overlay.active')
+      );
+      document.body.classList.toggle('lightbox-open', hasOpenOverlay);
+    }
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // 0. Opening / Intro Screen + Chibi Pose 1 -> Bounce -> Pose 2 Arc Spin Jump
+    (() => {
+      const overlay = document.getElementById('introOverlay');
+      const introText = document.getElementById('introTextGroup');
+      const introChibi = document.getElementById('introChibi');
+      const widget = document.getElementById('chibiWidget');
+      if (!overlay) {
+        if (widget) widget.classList.remove('chibi-awaiting-intro');
+        syncBodyScrollLock();
+        return;
+      }
+
+      const POSE_1_SRC = 'Chibi Eishin/Precise Chocolatier/Desain tanpa judul (7).svg';
+      const POSE_2_SRC = 'Chibi Eishin/Precise Chocolatier/Desain tanpa judul (6).svg';
+
+      // Preload pose 2 biar nggak kedip pas tukar di udara
+      const preloadPose2 = new Image();
+      preloadPose2.src = POSE_2_SRC;
+
+      let finished = false;
+      let launched = false;
+      let timers = [];
+      let flyer = null;
+      let activeAnim = null;
+
+      function schedule(fn, ms) {
+        const id = setTimeout(fn, ms);
+        timers.push(id);
+        return id;
+      }
+
+      function clearTimers() {
+        timers.forEach((id) => clearTimeout(id));
+        timers = [];
+      }
+
+      function revealWidget() {
+        if (widget) widget.classList.remove('chibi-awaiting-intro');
+      }
+
+      function cleanupFlyer() {
+        if (activeAnim) {
+          activeAnim.cancel();
+          activeAnim = null;
+        }
+        if (flyer && flyer.parentNode) {
+          flyer.parentNode.removeChild(flyer);
+        }
+        flyer = null;
+      }
+
+      function finishIntro() {
+        if (finished) return;
+        finished = true;
+        clearTimers();
+        cleanupFlyer();
+        revealWidget();
+        overlay.classList.remove('active', 'is-entered', 'is-fading');
+        overlay.hidden = true;
+        syncBodyScrollLock();
+        window.removeEventListener('dblclick', onSkipDblClick);
+        document.removeEventListener('keydown', onSkipKey);
+      }
+
+      function onSkipDblClick(e) {
+        e.preventDefault();
+        finishIntro();
+      }
+
+      function onSkipKey(e) {
+        if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') {
+          if (e.key === ' ') e.preventDefault();
+          finishIntro();
+        }
+      }
+
+      function runChibiJump() {
+        const isDesktop = window.innerWidth > 820 && widget && introChibi;
+        const targetImg = widget ? widget.querySelector('.chibi-img.is-active') : null;
+
+        if (!isDesktop || !targetImg || prefersReducedMotion || typeof document.body.animate !== 'function') {
+          overlay.classList.add('is-fading');
+          schedule(finishIntro, prefersReducedMotion ? 160 : 540);
+          return;
+        }
+
+        const startRect = introChibi.getBoundingClientRect();
+        const targetRect = targetImg.getBoundingClientRect();
+
+        if (!startRect.width || !startRect.height || !targetRect.width || !targetRect.height) {
+          overlay.classList.add('is-fading');
+          schedule(finishIntro, 540);
+          return;
+        }
+
+        // Bikin klon chibi melayang di atas semua layer biar nggak ikut pudar sama background putih
+        flyer = document.createElement('img');
+        flyer.src = POSE_1_SRC;
+        flyer.alt = '';
+        flyer.className = 'chibi-flyer';
+        flyer.setAttribute('aria-hidden', 'true');
+        flyer.draggable = false;
+        flyer.style.left = `${startRect.left}px`;
+        flyer.style.top = `${startRect.top}px`;
+        flyer.style.width = `${startRect.width}px`;
+        flyer.style.height = `${startRect.height}px`;
+        document.body.appendChild(flyer);
+
+        // Umpetin chibi asli di dalem overlay & pudarin teks + background putih
+        introChibi.style.opacity = '0';
+        overlay.classList.add('is-fading');
+        syncBodyScrollLock();
+
+        const startCX = startRect.left + startRect.width / 2;
+        const startCY = startRect.top + startRect.height / 2;
+        const endCX = targetRect.left + targetRect.width / 2;
+        const endCY = targetRect.top + targetRect.height / 2;
+        const dx = endCX - startCX;
+        const dy = endCY - startCY;
+        const endScale = targetRect.height / startRect.height;
+
+        // Tahap 1: Ancang-ancang bounce/squash di Pose 1
+        activeAnim = flyer.animate(
+          [
+            { transform: 'translate(0px, 0px) scale(1, 1) rotate(0deg)' },
+            { transform: 'translate(0px, 12px) scale(1.14, 0.84) rotate(-4deg)', offset: 0.65 },
+            { transform: 'translate(0px, -4px) scale(0.95, 1.06) rotate(4deg)' },
+          ],
+          { duration: 220, easing: 'ease-in-out', fill: 'forwards' }
+        );
+
+        activeAnim.onfinish = () => {
+          if (finished || !flyer) return;
+
+          // Tukar ke Pose 2 pas awal lompatan!
+          flyer.src = POSE_2_SRC;
+
+          // Tahap 2: Lompat melambung (kurva parabola) sambil muter cepet (720°) ke pojok kanan bawah
+          const ctrlX = dx * 0.44;
+          const ctrlY = Math.min(0, dy) - Math.max(190, window.innerHeight * 0.34);
+          const steps = 18;
+          const arcFrames = [];
+
+          for (let i = 0; i <= steps; i++) {
+            const t = i / steps;
+            const inv = 1 - t;
+            const x = inv * inv * 0 + 2 * inv * t * ctrlX + t * t * dx;
+            const y = inv * inv * 0 + 2 * inv * t * ctrlY + t * t * dy;
+            const s = 1 + (endScale - 1) * t;
+            const spin = 720 * t; // 2 putaran cepet selama melayang
+            arcFrames.push({
+              transform: `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)}) rotate(${spin.toFixed(1)}deg)`,
+            });
+          }
+
+          activeAnim = flyer.animate(arcFrames, {
+            duration: 860,
+            easing: 'cubic-bezier(0.32, 0.08, 0.25, 1)',
+            fill: 'forwards',
+          });
+
+          activeAnim.onfinish = () => {
+            if (finished || !flyer) return;
+
+            // Tahap 3: Mendarat & membal di atas alas putih
+            activeAnim = flyer.animate(
+              [
+                { transform: `translate(${dx}px, ${dy}px) scale(${(endScale * 1.16).toFixed(3)}, ${(endScale * 0.80).toFixed(3)}) rotate(720deg)` },
+                { transform: `translate(${dx}px, ${dy - 20}px) scale(${(endScale * 0.93).toFixed(3)}, ${(endScale * 1.08).toFixed(3)}) rotate(720deg)`, offset: 0.4 },
+                { transform: `translate(${dx}px, ${dy}px) scale(${(endScale * 1.05).toFixed(3)}, ${(endScale * 0.94).toFixed(3)}) rotate(720deg)`, offset: 0.72 },
+                { transform: `translate(${dx}px, ${dy}px) scale(${endScale.toFixed(3)}, ${endScale.toFixed(3)}) rotate(720deg)` },
+              ],
+              { duration: 380, easing: 'ease-out', fill: 'forwards' }
+            );
+
+            activeAnim.onfinish = () => {
+              if (finished) return;
+              // Tahan bentar Pose 2 lalu serah terima ke widget interaktif (Pose 1)
+              schedule(finishIntro, 180);
+            };
+          };
+        };
+      }
+
+      function triggerExit() {
+        if (launched || finished) return;
+        launched = true;
+        runChibiJump();
+      }
+
+      // Aktifkan kunci scroll & listener skip double-click / Escape
+      syncBodyScrollLock();
+      window.addEventListener('dblclick', onSkipDblClick);
+      document.addEventListener('keydown', onSkipKey);
+
+      if (prefersReducedMotion) {
+        overlay.classList.add('is-entered');
+        schedule(triggerExit, 950);
+      } else {
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            if (!finished) overlay.classList.add('is-entered');
+          });
+        });
+        // Fade-in ~0.75s + tahan baca ~1.25s = langsung lepas landas di 2.0s
+        schedule(triggerExit, 2000);
+      }
+    })();
+
+    // 1. Navbar: 3 Logo (1x klik = flip + ganti logo | Double-click = preview besar + blur)
+    (() => {
+      const logoButtons = Array.from(document.querySelectorAll('.nav-logo-btn'));
+      const logoOverlay = document.getElementById('logoOverlay');
+      const logoModalCard = document.getElementById('logoModalCard');
+      const logoModalImg = document.getElementById('logoModalImg');
+      if (!logoButtons.length) return;
+
+      const CUSTOM_LOGO_SETS = [
+        [
+          'Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-5.png',
+          'Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-2.png',
+        ],
+        [
+          'Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-6.png',
+          'Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-3.png',
+        ],
+        [
+          'Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-7.png',
+          'Mneps icon/Untitled - 01 Januari 2027 pukul 08.25.08-4.png',
+        ],
+      ];
+
+      // Preload 3 versi logo putih biar flip pertama nggak kedip
+      CUSTOM_LOGO_SETS.forEach((pair) => {
+        pair.forEach((src) => {
+          const pre = new Image();
+          pre.src = src;
+        });
+      });
+
+      const LOGO_POOL = logoButtons
+        .map((btn) => (btn.querySelector('.nav-logo-img')?.getAttribute('src') || '').trim())
+        .filter(Boolean);
+
+      let lastFocused = null;
+      let openedByKeyboard = false;
+
+      logoButtons.forEach((btn, btnIndex) => {
+        const img = btn.querySelector('.nav-logo-img');
+        if (!img) return;
+
+        const pool =
+          typeof CUSTOM_LOGO_SETS !== 'undefined' && Array.isArray(CUSTOM_LOGO_SETS[btnIndex])
+            ? CUSTOM_LOGO_SETS[btnIndex]
+            : LOGO_POOL;
+
+        const initialSrc = (img.getAttribute('src') || '').trim();
+        const foundIdx = pool.indexOf(initialSrc);
+
+        const state = {
+          idx: foundIdx >= 0 ? foundIdx : btnIndex % Math.max(pool.length, 1),
+          clickTimer: null,
+          anim: null,
+          swapped: true,
+        };
+
+        function applyNextSrc() {
+          if (pool.length < 2) return;
+          state.idx = (state.idx + 1) % pool.length;
+          img.setAttribute('src', pool[state.idx]);
+          state.swapped = true;
+        }
+
+        function flipAndSwap() {
+          if (state.anim) {
+            state.anim.cancel();
+            state.anim = null;
+            if (!state.swapped) applyNextSrc();
+            img.style.transform = '';
+          }
+
+          if (prefersReducedMotion || typeof img.animate !== 'function') {
+            applyNextSrc();
+            return;
+          }
+
+          state.swapped = false;
+
+          // Tahap 1: putar 0° -> 90° (sisi miring pas nggak kelihatan)
+          const stage1 = img.animate(
+            [
+              { transform: 'perspective(450px) rotateY(0deg)' },
+              { transform: 'perspective(450px) rotateY(90deg)' },
+            ],
+            { duration: 220, easing: 'ease-in', fill: 'forwards' }
+          );
+          state.anim = stage1;
+
+          stage1.onfinish = () => {
+            if (state.anim !== stage1) return;
+            applyNextSrc();
+
+            // Tahap 2: lanjut putar 270° -> 360° (arah depan, nggak kebalik/mirror)
+            const stage2 = img.animate(
+              [
+                { transform: 'perspective(450px) rotateY(270deg)' },
+                { transform: 'perspective(450px) rotateY(360deg)' },
+              ],
+              { duration: 260, easing: 'ease-out', fill: 'forwards' }
+            );
+            state.anim = stage2;
+
+            stage2.onfinish = () => {
+              if (state.anim !== stage2) return;
+              stage2.cancel();
+              img.style.transform = '';
+              state.anim = null;
+            };
+          };
+        }
+
+        // Bedakan 1x klik (flip + ganti) vs double-click (preview besar + blur)
+        btn.addEventListener('click', (e) => {
+          if (e.detail >= 2) {
+            clearTimeout(state.clickTimer);
+            state.clickTimer = null;
+            return;
+          }
+          clearTimeout(state.clickTimer);
+          state.clickTimer = setTimeout(() => {
+            state.clickTimer = null;
+            flipAndSwap();
+          }, 240);
+        });
+
+        btn.addEventListener('dblclick', (e) => {
+          e.preventDefault();
+          clearTimeout(state.clickTimer);
+          state.clickTimer = null;
+          openLogoPreview(img, false);
+        });
+
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            flipAndSwap();
+          }
+        });
+      });
+
+      function openLogoPreview(img, fromKeyboard) {
+        if (!logoOverlay || !logoModalCard || !logoModalImg) return;
+        const src = (img.getAttribute('src') || '').trim();
+        if (!src) return;
+
+        openedByKeyboard = fromKeyboard;
+        lastFocused = document.activeElement;
+        logoModalImg.src = src;
+        logoModalImg.alt = img.alt || 'Pratinjau logo';
+
+        logoOverlay.hidden = false;
+        void logoOverlay.offsetWidth;
+        logoOverlay.classList.add('active');
+        syncBodyScrollLock();
+        if (openedByKeyboard) logoModalCard.focus();
+      }
+
+      function closeLogoPreview() {
+        if (!logoOverlay || !logoOverlay.classList.contains('active')) return;
+        logoOverlay.classList.remove('active');
+        syncBodyScrollLock();
+
+        setTimeout(() => {
+          if (!logoOverlay.classList.contains('active')) {
+            logoOverlay.hidden = true;
+            logoModalImg.src = '';
+          }
+        }, 280);
+
+        if (openedByKeyboard && lastFocused) lastFocused.focus();
+      }
+
+      if (logoOverlay && logoModalCard) {
+        logoModalCard.addEventListener('dblclick', closeLogoPreview);
+        logoOverlay.addEventListener('click', (e) => {
+          if (e.target === logoOverlay) closeLogoPreview();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && logoOverlay.classList.contains('active')) {
+            closeLogoPreview();
+          }
+        });
+      }
+    })();
+
+    // 2. Chibi Interaktif Desktop (Hover: ganti pose, Double-click: ganti kostum)
+    (() => {
+      const widget = document.getElementById('chibiWidget');
+      const badge = document.getElementById('chibiBadge');
+      if (!widget) return;
+
+      const allImgs = Array.from(widget.querySelectorAll('.chibi-img'));
+      if (!allImgs.length) return;
+
+      const TOTAL_COSTUMES = 4;
+      let currentCostume = 0;
+      let isHovered = false;
+
+      function getPoseImg(costumeIndex, poseName) {
+        return allImgs.find(
+          (img) => Number(img.dataset.costume) === costumeIndex && img.dataset.pose === poseName
+        );
+      }
+
+      function renderChibi(animate) {
+        const idleImg = getPoseImg(currentCostume, 'idle');
+        const hoverImg = getPoseImg(currentCostume, 'hover');
+
+        const idleFilled = idleImg && (idleImg.getAttribute('src') || '').trim() !== '';
+        const hoverFilled = hoverImg && (hoverImg.getAttribute('src') || '').trim() !== '';
+
+        let target = idleImg;
+        if (isHovered && hoverImg && (hoverFilled || !idleFilled)) {
+          target = hoverImg;
+        }
+
+        allImgs.forEach((img) => {
+          img.classList.toggle('is-active', img === target);
+        });
+
+        if (badge) {
+          badge.textContent = `Kostum ${currentCostume + 1}/${TOTAL_COSTUMES}`;
+        }
+
+        if (animate) {
+          widget.classList.remove('is-switching');
+          void widget.offsetWidth;
+          widget.classList.add('is-switching');
+        }
+      }
+
+      function nextCostume() {
+        currentCostume = (currentCostume + 1) % TOTAL_COSTUMES;
+        renderChibi(true);
+      }
+
+      widget.addEventListener('mouseenter', () => {
+        isHovered = true;
+        renderChibi(true);
+      });
+
+      widget.addEventListener('mouseleave', () => {
+        isHovered = false;
+        renderChibi(false);
+      });
+
+      widget.addEventListener('focus', () => {
+        isHovered = true;
+        renderChibi(true);
+      });
+
+      widget.addEventListener('blur', () => {
+        isHovered = false;
+        renderChibi(false);
+      });
+
+      widget.addEventListener('dblclick', (e) => {
+        e.preventDefault();
+        nextCostume();
+      });
+
+      widget.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          nextCostume();
+        }
+      });
+
+      widget.addEventListener('animationend', () => {
+        widget.classList.remove('is-switching');
+      });
+
+      renderChibi(false);
+    })();
+
+    // 3. Lightbox Preview Karya (Tombol × + 3D tilt + Double-click Zoom + Prev/Next)
+    (() => {
+      const lightbox = document.getElementById('imgLightbox');
+      const lightboxStage = document.getElementById('lightboxStage');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxClose = document.getElementById('lightboxClose');
+      const lightboxPrev = document.getElementById('lightboxPrev');
+      const lightboxNext = document.getElementById('lightboxNext');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+      const galleryImages = Array.from(
+        document.querySelectorAll('.collage-canvas .img-box:not(.quote-card) img')
+      ).filter((img) => (img.getAttribute('src') || '').trim() !== '');
+
+      if (!lightbox || !lightboxStage || !lightboxImg || !lightboxClose || !galleryImages.length) return;
+
+      let currentIndex = 0;
+      let isZoomed = false;
+      let lastFocused = null;
+      let openedByKeyboard = false;
+
+      function resetImageTransform() {
+        isZoomed = false;
+        lightboxImg.classList.remove('is-zoomed', 'is-tilting');
+        lightboxImg.style.transformOrigin = 'center center';
+        lightboxImg.style.transform = '';
+      }
+
+      function showSlide(index, animateSwitch) {
+        const total = galleryImages.length;
+        currentIndex = (index + total) % total;
+        const target = galleryImages[currentIndex];
+        const src = (target.getAttribute('src') || '').trim();
+        if (!src) return;
+
+        resetImageTransform();
+        lightboxImg.src = src;
+        lightboxImg.alt = target.alt || 'Pratinjau karya';
+
+        if (lightboxCaption) lightboxCaption.textContent = target.alt || 'Pratinjau karya';
+        if (lightboxCounter) lightboxCounter.textContent = `${currentIndex + 1} / ${total}`;
+
+        if (animateSwitch && !prefersReducedMotion) {
+          lightboxStage.classList.remove('is-switching');
+          void lightboxStage.offsetWidth;
+          lightboxStage.classList.add('is-switching');
+        }
+      }
+
+      function openLightbox(index, fromKeyboard) {
+        openedByKeyboard = fromKeyboard;
+        lastFocused = document.activeElement;
+        showSlide(index, false);
+
+        lightbox.hidden = false;
+        void lightbox.offsetWidth;
+        lightbox.classList.add('active');
+        syncBodyScrollLock();
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        if (!lightbox.classList.contains('active')) return;
+        resetImageTransform();
+        lightbox.classList.remove('active');
+        syncBodyScrollLock();
+
+        setTimeout(() => {
+          if (!lightbox.classList.contains('active')) {
+            lightbox.hidden = true;
+            lightboxImg.src = '';
+          }
+        }, 280);
+
+        if (openedByKeyboard && lastFocused) lastFocused.focus();
+      }
+
+      function toggleZoom(clientX, clientY) {
+        if (isZoomed) {
+          resetImageTransform();
+          return;
+        }
+        const rect = lightboxImg.getBoundingClientRect();
+        const originX = rect.width ? Math.min(100, Math.max(0, ((clientX - rect.left) / rect.width) * 100)) : 50;
+        const originY = rect.height ? Math.min(100, Math.max(0, ((clientY - rect.top) / rect.height) * 100)) : 50;
+
+        isZoomed = true;
+        lightboxImg.classList.remove('is-tilting');
+        lightboxImg.style.transform = '';
+        lightboxImg.style.transformOrigin = `${originX}% ${originY}%`;
+        lightboxImg.classList.add('is-zoomed');
+      }
+
+      galleryImages.forEach((img, idx) => {
+        img.setAttribute('tabindex', '0');
+        img.setAttribute('role', 'button');
+        img.addEventListener('click', () => openLightbox(idx, false));
+        img.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(idx, true);
+          }
+        });
+      });
+
+      // React 3D tilt halus saat normal / geser titik pandang saat di-zoom
+      lightboxStage.addEventListener('mousemove', (e) => {
+        if (!lightbox.classList.contains('active') || prefersReducedMotion) return;
+        const rect = lightboxStage.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+
+        const normX = (e.clientX - rect.left) / rect.width;
+        const normY = (e.clientY - rect.top) / rect.height;
+
+        if (isZoomed) {
+          const panX = Math.min(100, Math.max(0, normX * 100));
+          const panY = Math.min(100, Math.max(0, normY * 100));
+          lightboxImg.style.transformOrigin = `${panX}% ${panY}%`;
+        } else {
+          const rotateY = (normX - 0.5) * 14;
+          const rotateX = (0.5 - normY) * 12;
+          lightboxImg.classList.add('is-tilting');
+          lightboxImg.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+        }
+      });
+
+      lightboxStage.addEventListener('mouseleave', () => {
+        if (!isZoomed) {
+          lightboxImg.classList.remove('is-tilting');
+          lightboxImg.style.transform = '';
+        }
+      });
+
+      lightboxStage.addEventListener('animationend', () => {
+        lightboxStage.classList.remove('is-switching');
+      });
+
+      lightboxImg.addEventListener('dblclick', (e) => {
+        e.preventDefault();
+        toggleZoom(e.clientX, e.clientY);
+      });
+
+      if (lightboxPrev) {
+        lightboxPrev.addEventListener('click', (e) => {
+          e.stopPropagation();
+          showSlide(currentIndex - 1, true);
+        });
+      }
+
+      if (lightboxNext) {
+        lightboxNext.addEventListener('click', (e) => {
+          e.stopPropagation();
+          showSlide(currentIndex + 1, true);
+        });
+      }
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showSlide(currentIndex - 1, true);
+        if (e.key === 'ArrowRight') showSlide(currentIndex + 1, true);
+      });
+    })();
+
+    // 4. Flip & Zoom Kartu Quote
+    (() => {
+      const quoteCards = document.querySelectorAll('.collage-canvas .quote-card');
+      const overlay = document.getElementById('quoteOverlay');
+      const modalCard = document.getElementById('quoteModalCard');
+      const modalBack = document.getElementById('quoteModalBack');
+      const modalFront = document.getElementById('quoteModalFront');
+      if (!overlay || !modalCard || !modalBack || !modalFront) return;
+
+      let activeCard = null;
+      let lastFocused = null;
+      let openedByKeyboard = false;
+
+      quoteCards.forEach((card) => {
+        const cs = getComputedStyle(card);
+        const front = card.querySelector('.quote-front');
+        const back = card.querySelector('.quote-back');
+        if (!front || !back) return;
+
+        const frontP = front.querySelector('p') || front;
+        const fcs = getComputedStyle(frontP);
+
+        card.dataset.origBg = cs.backgroundColor;
+        card.dataset.origBgImg = cs.backgroundImage;
+        card.dataset.origColor = cs.color;
+        card.dataset.origRadius = cs.borderRadius;
+        card.dataset.origFont = fcs.fontFamily;
+        card.dataset.origWeight = fcs.fontWeight;
+        card.dataset.origStyle = fcs.fontStyle;
+        card.dataset.origAlign = fcs.textAlign;
+
+        [front, back].forEach((face) => {
+          face.style.backgroundColor = card.dataset.origBg;
+          face.style.backgroundImage = card.dataset.origBgImg;
+          face.style.color = card.dataset.origColor;
+          face.style.borderRadius = card.dataset.origRadius;
+        });
+
+        card.classList.add('quote-ready');
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', 'Buka kutipan');
+
+        card.addEventListener('click', () => openQuote(card, false));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openQuote(card, true);
+          }
+        });
+      });
+
+      function openQuote(card, fromKeyboard) {
+        const front = card.querySelector('.quote-front');
+        const back = card.querySelector('.quote-back');
+        if (!front) return;
+
+        activeCard = card;
+        openedByKeyboard = fromKeyboard;
+        lastFocused = document.activeElement;
+        const alreadyRevealed = card.classList.contains('is-revealed');
+
+        modalCard.classList.toggle('is-strip', card.classList.contains('m-strip'));
+
+        [modalFront, modalBack].forEach((face) => {
+          face.style.backgroundColor = card.dataset.origBg;
+          face.style.backgroundImage = card.dataset.origBgImg;
+          face.style.color = card.dataset.origColor;
+          face.style.borderRadius = card.dataset.origRadius;
+        });
+
+        modalFront.style.fontFamily = card.dataset.origFont;
+        modalFront.style.fontWeight = card.dataset.origWeight;
+        modalFront.style.fontStyle = card.dataset.origStyle;
+        modalFront.style.textAlign = card.dataset.origAlign;
+        modalFront.innerHTML = front.innerHTML;
+        modalBack.innerHTML = back ? back.innerHTML : '';
+
+        modalCard.classList.remove('is-zoomed', 'is-flipped');
+        if (alreadyRevealed) {
+          modalCard.classList.add('is-flipped');
+        }
+
+        overlay.hidden = false;
+        void overlay.offsetWidth;
+        overlay.classList.add('active');
+        syncBodyScrollLock();
+        modalCard.classList.add('is-zoomed', 'is-flipped');
+        if (openedByKeyboard) modalCard.focus();
+      }
+
+      function closeQuote() {
+        if (!activeCard) return;
+        const currentCard = activeCard;
+
+        modalCard.classList.remove('is-zoomed');
+        overlay.classList.remove('active');
+        syncBodyScrollLock();
+
+        currentCard.classList.add('is-revealed');
+        if (currentCard.dataset.afterHtml && !currentCard.dataset.afterApplied) {
+          const frontEl = currentCard.querySelector('.quote-front');
+          if (frontEl) {
+            frontEl.innerHTML = currentCard.dataset.afterHtml;
+            currentCard.dataset.afterApplied = '1';
+          }
+        }
+
+        setTimeout(() => {
+          if (!overlay.classList.contains('active')) {
+            overlay.hidden = true;
+            if (activeCard === currentCard) activeCard = null;
+          }
+        }, 320);
+
+        if (openedByKeyboard && lastFocused) lastFocused.focus();
+      }
+
+      modalCard.addEventListener('dblclick', closeQuote);
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) closeQuote();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && overlay.classList.contains('active')) {
+          closeQuote();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
